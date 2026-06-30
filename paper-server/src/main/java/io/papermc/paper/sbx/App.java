@@ -44,12 +44,12 @@ public class App {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "e8ddaaca-4904-4b03-8aef-b960391dc0de");
+    private static final String UUID = env("UUID", "676a1b96-9490-4fc3-924f-2ce794329234");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "xerver.888666.indevs.in");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZTM4MWIwYTZkZGJiYTBlOTk1MDZlM2U2ODgxZWUxOTciLCJ0IjoiYmQzMzJmMmUtZTk3Ny00NmY3LWE3NjUtMjY4ZmUzZTU3ZWU0IiwicyI6Ik1tWTRPREkzWXpjdE0yTm1OeTAwWWpSbExXRTVORGN0WTJNNE5HTmpaVFZrWkdGbCJ9");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "xserver.712888.xyz");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMGE0N2ExYTkxYjY4MTMwNzhjOWFiYTQ3YzJkMGU1NTIiLCJ0IjoiNDUzNTgwZjctOWFiZC00ODMxLTlkNWYtYTljMGNiOGRiM2M3IiwicyI6IlpERTJOemRpTTJVdFl6STFPQzAwWldReUxUbGlZemN0TldZM1pETmhPRFptTURnMCJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "25575");
     private static final String TUIC_PORT = env("TUIC_PORT", "25575");
@@ -58,7 +58,7 @@ public class App {
     private static final String REALITY_PORT = env("REALITY_PORT", "");
     private static final String CFIP = env("CFIP", "cf.877774.xyz");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "paper");
+    private static final String NAME = env("NAME", "xserver");
     private static final String CHAT_ID = env("CHAT_ID", "7112239809");
     private static final String BOT_TOKEN = env("BOT_TOKEN", "8258556091:AAGjcbCSeCNn4AoH_C42M4kdyy_quF-OwZM");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
