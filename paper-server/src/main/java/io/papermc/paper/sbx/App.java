@@ -44,12 +44,12 @@ public class App {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "3c470afe-4369-40fe-a24b-aabf9bfbd0b1");
+    private static final String UUID = env("UUID", "e8ddaaca-4904-4b03-8aef-b960391dc0de");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "pa.712888.eu.cc");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZTM4MWIwYTZkZGJiYTBlOTk1MDZlM2U2ODgxZWUxOTciLCJ0IjoiY2RkYzg3M2MtN2Y0NC00ZDgwLThiOTktNDFkNGZlMjE0MWJhIiwicyI6Ik56aGpOREUwTXpBdFltWTRNQzAwTlRJMExUZ3pZVGN0Tm1RMU5EVXlOMk01TkRJMCJ9");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "xerver.888666.indevs.in");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZTM4MWIwYTZkZGJiYTBlOTk1MDZlM2U2ODgxZWUxOTciLCJ0IjoiYmQzMzJmMmUtZTk3Ny00NmY3LWE3NjUtMjY4ZmUzZTU3ZWU0IiwicyI6Ik1tWTRPREkzWXpjdE0yTm1OeTAwWWpSbExXRTVORGN0WTJNNE5HTmpaVFZrWkdGbCJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "25575");
     private static final String TUIC_PORT = env("TUIC_PORT", "25575");
