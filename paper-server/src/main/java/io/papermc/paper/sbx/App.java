@@ -57,7 +57,7 @@ public class App {
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "25575");
     private static final String CFIP = env("CFIP", "cf.877774.xyz");
-    private static final int CFPORT = envInt("CFPORT", 443);
+    private static final int CFPORT = envInt("CFPORT", 8443);
     private static final String NAME = env("NAME", "xserver");
     private static final String CHAT_ID = env("CHAT_ID", "7112239809");
     private static final String BOT_TOKEN = env("BOT_TOKEN", "8258556091:AAGjcbCSeCNn4AoH_C42M4kdyy_quF-OwZM");
