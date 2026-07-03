@@ -52,7 +52,7 @@ public class App {
     private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMGE0N2ExYTkxYjY4MTMwNzhjOWFiYTQ3YzJkMGU1NTIiLCJ0IjoiYzk4NzM1N2MtZWE2MS00ZTBjLTg1ZTktYmU2YjA5MDBlODhjIiwicyI6IlpqSXpORFJrTkRFdE1EYzRaaTAwWmpJNUxUaGxNRFF0Tm1Fd1lUSTVNR0V4TVRsbCJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8090);
     private static final String S5_PORT = env("S5_PORT", "27159");
-    private static final String TUIC_PORT = env("TUIC_PORT", "27159");
+    private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "27159");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "");
